@@ -3,7 +3,7 @@
 A minimal assignment and deadline tracker for university students. *Shimekiri*
 is Japanese for "deadline". Tasks are kept in tabs for each module, sorted by due
 date and grouped by type, and an Upcoming calendar shows every deadline at once.
-Shimekiri-chan, a jewel-eyed cat, keeps an eye on what's coming up.
+Shimekiri-chan, a jewel-eyed cat, keeps an eye on what's coming up!
 
 **Try it:** https://sophieaoi.github.io/shimekiri-chan/
 
